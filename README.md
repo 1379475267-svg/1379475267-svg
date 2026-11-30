@@ -4,7 +4,7 @@
 
 <img src="assets/profile-banner.svg" width="100%" alt="Haoran Fei — Autonomous systems · Creative software" />
 
-**Electronic Information Science student building autonomous systems, embedded devices, and creative software.**
+**Electronic Information Science student building robotics tools, desktop apps, and interactive audio projects.**
 
 ROS · PX4 · STM32 · Rust · Tauri · TypeScript · Vue · FastAPI · Web Audio
 
@@ -17,43 +17,31 @@ ROS · PX4 · STM32 · Rust · Tauri · TypeScript · Vue · FastAPI · Web Audi
 <table>
   <tr>
     <td width="50%">
-      <a href="https://fhrzz.me/projects/rail-drone-mission-studio/"><img src="assets/raildrone-coordination.png" alt="RailDrone browser prototype showing mission and coordination workspaces" /></a>
-      <br /><strong>RailDrone Mission Studio</strong><br />Mission planning and robot–drone coordination.<br /><sub>Browser software prototype</sub>
+      <a href="https://fhrzz.me/projects/rail-drone-mission-studio/"><img src="assets/raildrone-coordination.png" alt="RailDrone mission planning and coordination workspace" /></a>
+      <br /><strong>RailDrone Mission Studio</strong><br />A browser prototype for mission planning, contact-wire review, and robot–drone coordination.<br />
+      <a href="https://github.com/1379475267-svg/rail-drone-mission-studio">Source</a> · <a href="https://fhrzz.me/projects/rail-drone-mission-studio/">Demo</a> · <a href="https://1379475267-svg.github.io/rail-drone-mission-studio/">Demo mirror</a>
     </td>
     <td width="50%">
       <a href="https://fhrzz.me/projects/string-blade/"><img src="assets/string-blade.webp" alt="String Blade guitar-chord combat game" /></a>
-      <br /><strong>String Blade</strong><br />Guitar chords become game controls.<br /><sub>Curated by <a href="https://dead.army/games/string-blade-c8627c">DEAD.ARMY</a></sub>
+      <br /><strong>String Blade</strong><br />A guitar-chord combat game with microphone, MIDI, and manual chord input.<br />
+      <a href="https://github.com/1379475267-svg/String-Blade">Source</a> · <a href="https://fhrzz.me/projects/string-blade/">Play</a> · <a href="https://stringblade.netlify.app/">Play mirror</a><br />
+      <sub>Curated by <a href="https://dead.army/games/string-blade-c8627c">DEAD.ARMY</a></sub>
     </td>
   </tr>
 </table>
 
-- **[Nonconvex-α Standard Drone](https://github.com/1379475267-svg/nonconvex-alpha-standard)** — A recoverable team source snapshot and workflow for secondary development of an educational research drone.<br /><sub>ROS 1 · PX4 · C++ · Livox · Faster-LIO</sub>
+- **[Nonconvex-α Standard Drone](https://github.com/1379475267-svg/nonconvex-alpha-standard)** — Student-team source and configuration baseline for secondary development of a ROS/PX4 research drone.
+- **[DocPilot](https://fhrzz.me/docpilot/)** — Windows document organizer with editable rename suggestions, a preview, and an undo option.
+- **[GameMemory](https://github.com/1379475267-svg/GameMemory)** — A personal game library with Steam import, ratings, and reviews. [Demo](https://fhrzz.me/projects/gamememory/)
+- **[ChordPilot](https://github.com/1379475267-svg/ChordPilot)** — Audio analysis that turns an uploaded track into a synchronized chord timeline. [Demo](https://fhrzz.me/projects/chordpilot/)
+- **[Personal portfolio](https://github.com/1379475267-svg/haoran-fei-portfolio)** — A React and TypeScript site with project write-ups and interactive demos. [Visit the site](https://fhrzz.me/)
 
-- **[RailDrone Mission Studio](https://github.com/1379475267-svg/rail-drone-mission-studio)** — Mission planning, contact-wire review, and robot–drone coordination in a runnable browser prototype. No real hardware connection.<br /><sub>Vue 3 · TypeScript · Pinia · SVG / Canvas</sub> · [Try it](https://fhrzz.me/projects/rail-drone-mission-studio/) / [Global](https://1379475267-svg.github.io/rail-drone-mission-studio/)
+More projects: [DeadTime](https://github.com/1379475267-svg/DeadTime) · [Fret & Key Theory Lab](https://github.com/1379475267-svg/fretboard-caged-lab) · [Interactive Particle Saturn](https://github.com/1379475267-svg/interactive-particle-saturn)
 
-- **[String Blade](https://github.com/1379475267-svg/String-Blade)** — A guitar-chord combat game supporting microphone, MIDI, and manual chord input.<br /><sub>TypeScript · Phaser · Web Audio · Web MIDI</sub> · [Play](https://fhrzz.me/projects/string-blade/) / [Global](https://stringblade.netlify.app)
+## Recent work
 
-- **[DocPilot](https://fhrzz.me/docpilot/)** — A Windows document organizer with editable naming suggestions, previews before changes, and an undo option for the latest operation.<br /><sub>Tauri · Rust · Vue 3 · SQLite · Windows v0.1</sub> · [Overview & download](https://fhrzz.me/docpilot/)
-
-- **[GameMemory](https://github.com/1379475267-svg/GameMemory)** — A personal game archive with Steam import, ratings, tags, reviews, and a local-data fallback.<br /><sub>Vue · Supabase · Netlify Functions</sub> · [Try it](https://fhrzz.me/projects/gamememory/) / [Global](https://1gamememory1.netlify.app)
-
-- **[DeadTime](https://github.com/1379475267-svg/DeadTime)** — A Windows desktop beta that reads League of Legends' documented local player API and switches to an existing entertainment window after a confirmed death.<br /><sub>Python · PySide6 · Windows API · pytest</sub> · [Overview & download](https://fhrzz.me/deadtime/)
-
-- **[ChordPilot](https://github.com/1379475267-svg/ChordPilot)** — An audio-analysis app that turns uploaded music into a synchronized chord timeline.<br /><sub>Vue · FastAPI · librosa</sub> · [Try it](https://fhrzz.me/projects/chordpilot/)
-
-More experiments: [Fret & Key Theory Lab](https://github.com/1379475267-svg/fretboard-caged-lab) · [Interactive Particle Saturn](https://github.com/1379475267-svg/interactive-particle-saturn) · [All repositories](https://github.com/1379475267-svg?tab=repositories)
-
-## Current mission
-
-I am working with a student team on the secondary development of a **Nonconvex-α educational research drone**. My current learning path follows the autonomy loop:
-
-`Sense → Localize → Plan → Validate`
-
-- Preserve a recoverable source and configuration baseline before changing hardware-facing systems.
-- Connect Livox Mid-360 sensing, Faster-LIO localization, local planning, and PX4 flight control into one understandable workflow.
-- Move each change from static checks and simulation to propeller-off tests and controlled flight validation.
-
-Alongside the drone work, I build desktop, web, and music-technology products that turn complex systems into usable tools.
+- **EcoSound Sentinel (声境哨兵)** — A team project for reviewing bird calls in field recordings. My work covers aligning outputs from two audio engines, displaying spectrograms, and enabling playback and human review.
+- **Autonomous systems** — I work with a student team on the Nonconvex-α research drone, preserving a recoverable baseline and tracing how the sensing, localization, planning, and flight-control components fit together.
 
 ## Capability map
 
