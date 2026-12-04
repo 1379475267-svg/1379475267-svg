@@ -49,9 +49,13 @@
 
 - **[Nonconvex-α Standard Drone](https://github.com/1379475267-svg/nonconvex-alpha-standard)** — Team source and configuration baseline for a ROS/PX4 research drone.
 - **[ChordPilot](https://github.com/1379475267-svg/ChordPilot)** — Generates a synchronized chord timeline from an uploaded track. [Demo](https://fhrzz.me/projects/chordpilot/)
-- **[Personal portfolio](https://github.com/1379475267-svg/haoran-fei-portfolio)** — Project write-ups and interactive demos in React and TypeScript. [Visit the site](https://fhrzz.me/)
+- **[Personal portfolio](https://github.com/1379475267-svg/haoran-fei-portfolio)** — Bilingual project write-ups with interactive React components, statically rendered with Astro. [Visit the site](https://fhrzz.me/)
 
 More projects · [DeadTime](https://github.com/1379475267-svg/DeadTime) · [Fret & Key Theory Lab](https://github.com/1379475267-svg/fretboard-caged-lab) · [Interactive Particle Saturn](https://github.com/1379475267-svg/interactive-particle-saturn)
+
+## Open source
+
+- **[BirdNET-Analyzer](https://github.com/birdnet-team/BirdNET-Analyzer)** — Revised 14 Simplified Chinese GUI strings, including terms for spectrograms, manual review, precision, and dropout. Merged upstream in [#1005](https://github.com/birdnet-team/BirdNET-Analyzer/pull/1005) (Oct 2026).
 
 ## Recent work
 
