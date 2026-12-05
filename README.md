@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="assets/brand-mark.png" width="48" alt="Haoran Fei personal mark" />
-
-<img src="assets/profile-banner.svg" width="100%" alt="Haoran Fei — Autonomous systems · Creative software" />
+<a href="https://fhrzz.me/"><img src="assets/profile-banner.svg" width="100%" alt="HAORAN FEI — electronic information / student developer · autonomous systems · creative software" /></a>
 
 **Electronic Information Science student building robotics tools, desktop apps, and interactive audio projects.**
 
@@ -10,7 +8,9 @@
 
 </div>
 
-## Selected work
+<br />
+
+<img src="assets/section-work.svg" width="100%" alt="01 / Selected work" />
 
 <table>
   <tr>
@@ -53,11 +53,15 @@
 
 More projects · [DeadTime](https://github.com/1379475267-svg/DeadTime) · [Fret & Key Theory Lab](https://github.com/1379475267-svg/fretboard-caged-lab) · [Interactive Particle Saturn](https://github.com/1379475267-svg/interactive-particle-saturn)
 
-## Open source
+<br />
+
+<img src="assets/section-open-source.svg" width="100%" alt="02 / Open source" />
 
 - **[BirdNET-Analyzer](https://github.com/birdnet-team/BirdNET-Analyzer)** — Revised 14 Simplified Chinese GUI strings, including terms for spectrograms, manual review, precision, and dropout. Merged upstream in [#1005](https://github.com/birdnet-team/BirdNET-Analyzer/pull/1005) (Oct 2026).
 
-## Recent work
+<br />
+
+<img src="assets/section-now.svg" width="100%" alt="03 / Recent work" />
 
 - **EcoSound Sentinel (声境哨兵)** — A team project for reviewing bird calls in field recordings. My work covers aligning outputs from two audio engines, displaying spectrograms, and enabling playback and human review.
 - **Autonomous systems** — I work with a student team on the Nonconvex-α research drone, preserving a recoverable baseline and tracing how the sensing, localization, planning, and flight-control components fit together.
@@ -75,11 +79,21 @@ More projects · [DeadTime](https://github.com/1379475267-svg/DeadTime) · [Fret
 
 </details>
 
-## Engineering approach
+<br />
+
+<img src="assets/section-method.svg" width="100%" alt="04 / Engineering approach" />
 
 - **Preserve the baseline.** Keep original code, configuration, and known-good behavior recoverable.
 - **Test in layers.** Verify assumptions through static checks, simulation, hardware-safe tests, and controlled real-world trials.
 - **Document the evidence.** Record what changed, why it changed, and what proved the result.
 - **Ship understandable systems.** Build working tools whose behavior can be inspected and explained.
 
-<p align="center"><a href="https://fhrzz.me/">fhrzz.me</a> · <a href="https://1379475267-svg.github.io/haoran-fei-portfolio/">GitHub Pages mirror</a></p>
+<br />
+
+<div align="center">
+
+<a href="mailto:fei1379475267@gmail.com"><img src="assets/profile-footer.svg" width="100%" alt="05 / Contact — Say hi" /></a>
+
+<sub><a href="https://fhrzz.me/">fhrzz.me</a> · <a href="https://1379475267-svg.github.io/haoran-fei-portfolio/">GitHub Pages mirror</a> · <a href="mailto:fei1379475267@gmail.com">Gmail</a> · <a href="mailto:1379475267@qq.com">QQ Email</a> · <a href="https://space.bilibili.com/19876581">Bilibili</a></sub>
+
+</div>
