@@ -1,10 +1,10 @@
 <div align="center">
 
-<a href="https://fhrzz.me/"><img src="assets/profile-banner.svg" width="100%" alt="HAORAN FEI — electronic information / student developer · autonomous systems · creative software" /></a>
+<a href="https://fhrzz.me/"><img src="assets/profile-banner.svg" width="100%" alt="HAORAN FEI, hand-written — Electronic Information Science · UESTC" /></a>
 
 **Electronic Information Science student building robotics tools, desktop apps, and interactive audio projects.**
 
-[**Portfolio ↗**](https://fhrzz.me/) · [Gmail](mailto:fei1379475267@gmail.com) · [QQ Email](mailto:1379475267@qq.com) · [Bilibili](https://space.bilibili.com/19876581)
+[**Portfolio ↗**](https://fhrzz.me/) · [Gmail](mailto:fei1379475267@gmail.com) · [QQ Email](mailto:1379475267@qq.com)
 
 </div>
 
@@ -57,7 +57,7 @@ More projects · [DeadTime](https://github.com/1379475267-svg/DeadTime) · [Fret
 
 <img src="assets/section-open-source.svg" width="100%" alt="02 / Open source" />
 
-- **[BirdNET-Analyzer](https://github.com/birdnet-team/BirdNET-Analyzer)** — Revised 14 Simplified Chinese GUI strings, including terms for spectrograms, manual review, precision, and dropout. Merged upstream in [#1005](https://github.com/birdnet-team/BirdNET-Analyzer/pull/1005) (Oct 2026).
+- **[BirdNET-Analyzer](https://github.com/birdnet-team/BirdNET-Analyzer)** — Revised Simplified Chinese GUI terminology, including spectrograms, manual review, precision, and dropout ([#1005](https://github.com/birdnet-team/BirdNET-Analyzer/pull/1005)). The change shipped in [v3.0.0](https://github.com/birdnet-team/BirdNET-Analyzer/releases/tag/v3.0.0), and the release notes list me among the new contributors.
 
 <br />
 
@@ -81,7 +81,7 @@ More projects · [DeadTime](https://github.com/1379475267-svg/DeadTime) · [Fret
 
 <br />
 
-<img src="assets/section-method.svg" width="100%" alt="04 / Engineering approach" />
+<img src="assets/section-method.svg" width="100%" alt="04 / How I work" />
 
 - **Preserve the baseline.** Keep original code, configuration, and known-good behavior recoverable.
 - **Test in layers.** Verify assumptions through static checks, simulation, hardware-safe tests, and controlled real-world trials.
@@ -94,6 +94,6 @@ More projects · [DeadTime](https://github.com/1379475267-svg/DeadTime) · [Fret
 
 <a href="mailto:fei1379475267@gmail.com"><img src="assets/profile-footer.svg" width="100%" alt="05 / Contact — Say hi" /></a>
 
-<sub><a href="https://fhrzz.me/">fhrzz.me</a> · <a href="https://1379475267-svg.github.io/haoran-fei-portfolio/">GitHub Pages mirror</a> · <a href="mailto:fei1379475267@gmail.com">Gmail</a> · <a href="mailto:1379475267@qq.com">QQ Email</a> · <a href="https://space.bilibili.com/19876581">Bilibili</a></sub>
+<sub><a href="https://fhrzz.me/">fhrzz.me</a> · <a href="https://1379475267-svg.github.io/haoran-fei-portfolio/">GitHub Pages mirror</a> · <a href="mailto:fei1379475267@gmail.com">Gmail</a> · <a href="mailto:1379475267@qq.com">QQ Email</a></sub>
 
 </div>
