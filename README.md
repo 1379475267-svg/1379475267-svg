@@ -22,11 +22,27 @@
       <a href="https://github.com/1379475267-svg/rail-drone-mission-studio">Source</a> · <a href="https://fhrzz.me/projects/rail-drone-mission-studio/">Demo</a> · <a href="https://1379475267-svg.github.io/rail-drone-mission-studio/">Mirror</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://fhrzz.me/projects/string-blade/"><img src="assets/string-blade.webp" width="440" alt="String Blade guitar-chord combat game" /></a>
+      <a href="https://fhrzz.me/projects/string-blade/"><img src="assets/string-blade-handdrawn.webp" width="440" alt="String Blade: a hand-drawn boss duel played with guitar chords" /></a>
       <br /><strong>String Blade</strong><br />
-      <sub>Music games · Phaser · Web Audio</sub>
-      <p>Play guitar chords through a microphone, MIDI, or manual input to control combat.</p>
+      <sub>Music games · TypeScript · Canvas · Web Audio</sub>
+      <p>A hand-drawn chord game: play a real guitar, MIDI keyboard or keys, with a stage on tension and resolution.</p>
       <a href="https://github.com/1379475267-svg/String-Blade">Source</a> · <a href="https://fhrzz.me/projects/string-blade/">Play</a> · <a href="https://stringblade.netlify.app/">Mirror</a> · <a href="https://dead.army/games/string-blade-c8627c">DEAD.ARMY feature</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/1379475267-svg/xiezitai"><img src="assets/xiezitai.webp" width="440" alt="写字台 pen-plotter handwriting software in math homework mode" /></a>
+      <br /><strong>写字台 · Pen-plotter handwriting</strong><br />
+      <sub>Hardware tools · Python · FastAPI · GRBL</sub>
+      <p>Turns text and maths notation into single-line handwriting and drives GRBL writing machines.</p>
+      <a href="https://github.com/1379475267-svg/xiezitai">Source</a> · <a href="https://github.com/1379475267-svg/xiezitai/releases/latest">Windows download</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/1379475267-svg/xiaochaopu"><img src="assets/xiaochaopu.webp" width="440" alt="小抄铺 ordering site and live order progress" /></a>
+      <br /><strong>小抄铺 · Campus shop ordering site</strong><br />
+      <sub>Web apps · FastAPI · SQLite · JavaScript</sub>
+      <p>Customers paste text, pick a style and paper, and follow the order live, with a small admin page.</p>
+      <a href="https://github.com/1379475267-svg/xiaochaopu">Source</a>
     </td>
   </tr>
   <tr>
@@ -75,7 +91,7 @@ More projects · [DeadTime](https://github.com/1379475267-svg/DeadTime) · [Fret
 | Embedded systems | STM32 · C/C++ · sensor input · alert output |
 | Desktop applications | Rust · Tauri · Vue 3 · SQLite · Python · PySide6 |
 | Web and audio | TypeScript · React · Vue · FastAPI · Supabase · Web Audio · librosa |
-| Creative coding | Phaser · Three.js · Web MIDI |
+| Creative coding | Canvas · Three.js · Web MIDI |
 
 </details>
 
