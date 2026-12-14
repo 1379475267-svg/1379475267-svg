@@ -73,6 +73,7 @@ More projects · [DeadTime](https://github.com/1379475267-svg/DeadTime) · [Fret
 
 <img src="assets/section-open-source.svg" width="100%" alt="02 / Open source" />
 
+- **[Larp](https://github.com/larpcity/larp)** — Localized the classic F10 Controls menu across 11 languages, covering all 45 key bindings and preserving the default hints for each control profile. My [original contribution](https://github.com/larpcity/larp/pull/2119) was merged through [#6309](https://github.com/larpcity/larp/pull/6309).
 - **[BirdNET-Analyzer](https://github.com/birdnet-team/BirdNET-Analyzer)** — Revised Simplified Chinese GUI terminology, including spectrograms, manual review, precision, and dropout ([#1005](https://github.com/birdnet-team/BirdNET-Analyzer/pull/1005)). The change shipped in [v3.0.0](https://github.com/birdnet-team/BirdNET-Analyzer/releases/tag/v3.0.0), and the release notes list me among the new contributors.
 
 <br />
