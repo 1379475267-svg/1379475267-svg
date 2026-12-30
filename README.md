@@ -1,5 +1,4 @@
 <div align="center">
-
 <a href="https://fhrzz.me/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/profile-banner.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/profile-banner.svg" />
@@ -132,7 +131,6 @@ When a project gives me an answer, I want a way to check it. In RipplePath I can
 <br />
 
 <div align="center">
-
 <a href="mailto:fei1379475267@gmail.com"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/profile-footer.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/profile-footer.svg" />
