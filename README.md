@@ -1,6 +1,10 @@
 <div align="center">
 
-<a href="https://fhrzz.me/"><img src="assets/profile-banner.svg" width="100%" alt="HAORAN FEI, hand-written — Electronic Information Science · UESTC" /></a>
+<a href="https://fhrzz.me/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/profile-banner.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-banner.svg" />
+  <img src="assets/profile-banner.svg" width="100%" alt="HAORAN FEI, hand-written — Electronic Information Science · UESTC" />
+</picture></a>
 
 I study electronic information science and build tools for drones and pen plotters. I also made a game you can play with a guitar.
 
@@ -11,7 +15,11 @@ I study electronic information science and build tools for drones and pen plotte
 - **29 Dec 2026** · [**String Blade**](https://fhrzz.me/projects/string-blade/) is listed on [PixelPunk](https://pixelpunk.studio/library/string-blade-62ce5e67) and [DEAD.ARMY](https://dead.army/games/string-blade-c8627c).
 - **21 Dec 2026** · Our [heavy-lift quadcopter](https://fhrzz.me/en/#payload) made its first flight, four days after we tested the power system.
 
-<img src="assets/section-work.svg" width="100%" alt="01 / Selected work" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/section-work.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-work.svg" />
+  <img src="assets/section-work.svg" width="100%" alt="01 / Selected work" />
+</picture>
 
 <table>
   <tr>
@@ -77,14 +85,22 @@ I study electronic information science and build tools for drones and pen plotte
 
 <br />
 
-<img src="assets/section-open-source.svg" width="100%" alt="02 / Open source" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/section-open-source.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-open-source.svg" />
+  <img src="assets/section-open-source.svg" width="100%" alt="02 / Open source" />
+</picture>
 
 - **Larp** · I localized the F10 Controls menu across 11 languages, covering 45 key bindings. My patch (#2119) landed through #6309.
 - **[BirdNET-Analyzer](https://github.com/birdnet-team/BirdNET-Analyzer)** · I revised the Simplified Chinese terms for spectrograms, review and model settings in [#1005](https://github.com/birdnet-team/BirdNET-Analyzer/pull/1005). The changes shipped in [v3.0.0](https://github.com/birdnet-team/BirdNET-Analyzer/releases/tag/v3.0.0).
 
 <br />
 
-<img src="assets/section-now.svg" width="100%" alt="03 / Recent work" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/section-now.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-now.svg" />
+  <img src="assets/section-now.svg" width="100%" alt="03 / Recent work" />
+</picture>
 
 - **[RipplePick · 涟途拣货助手](https://github.com/1379475267-svg/ripplepick)** · Two lists can have the same total and still disagree on what to pick. I built a tool to check each item code before planning the route. [Try it offline](https://github.com/1379475267-svg/ripplepick/releases/latest)
 - **[EcoSound Sentinel · 声境哨兵](https://github.com/1379475267-svg/EcoSound-Sentinel)** · I aligned BirdBox detections with BirdNET suggestions so reviewers can replay the original bird call and inspect its spectrogram.
@@ -105,7 +121,11 @@ I study electronic information science and build tools for drones and pen plotte
 
 <br />
 
-<img src="assets/section-method.svg" width="100%" alt="04 / How I work" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/section-method.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-method.svg" />
+  <img src="assets/section-method.svg" width="100%" alt="04 / How I work" />
+</picture>
 
 When a project gives me an answer, I want a way to check it. In RipplePath I can compare a learned route with Dijkstra’s. In EcoSound I can listen to the exact moment a model flagged. For a pen plotter, a test sheet shows how much pressure each pen needs.
 
@@ -113,7 +133,11 @@ When a project gives me an answer, I want a way to check it. In RipplePath I can
 
 <div align="center">
 
-<a href="mailto:fei1379475267@gmail.com"><img src="assets/profile-footer.svg" width="100%" alt="05 / Contact — Say hi" /></a>
+<a href="mailto:fei1379475267@gmail.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/profile-footer.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-footer.svg" />
+  <img src="assets/profile-footer.svg" width="100%" alt="05 / Contact — Say hi" />
+</picture></a>
 
 <sub><a href="https://fhrzz.me/">fhrzz.me</a> · <a href="https://1379475267-svg.github.io/haoran-fei-portfolio/">GitHub Pages mirror</a> · <a href="mailto:fei1379475267@gmail.com">Gmail</a> · <a href="mailto:1379475267@qq.com">QQ Email</a></sub>
 
